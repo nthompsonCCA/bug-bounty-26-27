@@ -1,0 +1,218 @@
+* {
+    width:80%;
+}
+
+a,
+a:visited {
+    color:rgb(255, 255, 255);
+}
+
+    /* start of page stuff */
+
+body {
+    height:100vh;
+    display: flex;
+    flex-direction:column;
+    flex:1 1 0 ;
+}
+
+#row1 {
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-evenly;
+    background-color:#202938;
+    color:rgb(255, 255, 255);
+
+}
+
+.row1text {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:space-evenly;
+}
+
+#openingsampletext {
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-evenly;
+}
+
+.openingparagraph {
+    color:rgb(190, 190, 190);
+}
+
+.openinglink {
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+}
+
+#thelink {
+    display:flex;
+    font-size:large;
+    color:rgb(255, 255, 255);
+    background-color:rgb(59,130,246);
+    padding:10px;
+}
+
+#theblank {
+    display:flex;
+}
+
+.row1picture {
+    display:flex;
+}
+
+#pictureofastick {
+    height:200px;
+    width:200px;
+
+}
+
+    /* pictures */
+
+.pictureheader {
+    text-align:center;
+}
+
+
+ img {
+    height: 100px;
+    width: 100px;
+    padding: 0px;
+}
+
+#row2 {
+    background-color:rgb(255, 255, 255);
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+    /* indivudial picture-text alignment */
+
+.pic1 {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100px;
+}
+
+.pic2 {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100px;
+}
+
+.pic3 {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100px;
+}
+
+.pic4 {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100px;
+}
+    /* quote */
+
+#row3 {
+    background-color:rgb(230, 231, 235);
+    padding-top: 15px;
+    padding-bottom: 30px;
+    text-align: center;
+    font-size: x-large;
+}
+
+.quote {
+    margin-left:100px;
+}
+
+    /* other stuff */
+
+#row4 {
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color:rgb(255, 255, 255);
+    padding-bottom:20px;
+    padding-top:20px;
+}
+
+    /* flexbox sandwich */
+
+.blank1 {
+    display:flex;
+    flex-direction:column;
+    background-color:rgb(255, 255, 255);
+}
+.fancybluebox {
+    display:flex;
+    flex-direction:row;
+    text-align:center;
+    align-items:center;
+    justify-content:space-evenly;
+    background-color:rgb(59,130,246);
+    color:rgb(255, 255, 255);
+}
+
+#calltoaction {
+    display:flex;
+    flex-direction:column;
+    text-align:center;
+    align-items:center;
+    justify-content:space-evenly;
+    
+}
+
+.h2action {
+    display:flex;
+}
+
+.p1action {
+    display:flex;
+}
+
+#calltolink {
+    display:flex;
+    font-size:x-large;
+    color:rgb(255, 255, 255);
+    
+}
+
+.blank2 {
+    display:flex;
+    flex-direction:column;
+    background-color:rgb(255, 255, 255);
+}
+
+    /* BACK to other stuff */
+
+#header {
+    background-color:#202938;
+    color:rgb(255, 255, 255);
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+}
+
+#copyright {
+    background-color:#202938;
+    color:rgb(255, 255, 255);
+    padding-bottom: 1000px;
+    text-align:center;
+}
