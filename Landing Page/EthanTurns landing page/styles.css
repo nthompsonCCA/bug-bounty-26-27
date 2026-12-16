@@ -1,0 +1,103 @@
+* {
+    font-family: 'Arial';
+    /* Used Arial because I couldn't figure out how to get Roboto to work. */
+    background-color: white;
+}
+
+.logo {
+    font-size: 24px;
+    color: #F9FAF8;
+    background-color: #1F2937;
+    width: 200px;
+    display: flex;
+   }
+
+.middletop {
+    display: flex;
+    flex-direction: column;
+    background-color: #1F2937;
+}
+
+.heading {
+    background-color: #1F2937;
+    padding: 10px;
+    display: flex;
+}
+
+.headerlink{
+    background-color: #1F2937;
+    display: flex;
+    width: 150px;
+    color: white;
+}
+
+.main {
+    background-color: #1F2937;
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+    display: flex;
+}
+
+.secondary {
+    background-color: #1F2937;
+    font-size: 18px;
+    color: #E5E7EB;
+    display: flex;
+}
+
+.subtext {
+    display: flex;
+    flex-direction: row;
+}
+
+.random {
+    display: flex;
+    flex-direction: column;
+}
+
+.signup {
+    background-color: #1F2937;
+}
+
+.infoheading {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    display: flex;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+
+.author {
+    background-color: #E5E7EB;
+}
+
+.quotebox {
+    background-color: #E5E7EB;
+}
+
+.cta {
+    background-color: aqua;
+}
+
+.bottom {
+    background-color: aqua;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}
+
+.copyright {
+    background-color: #1F2937;
+    color: white;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    padding: 20px;
+}
