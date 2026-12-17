@@ -1,0 +1,108 @@
+*{
+    font-family:sans-serif;
+    margin: 0;
+
+}
+.flex-container{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center ;
+    gap:16px;
+    padding: 50px;
+    
+
+}
+.flex-container div {
+    height: 250px;
+    background: white;
+    flex: 1;
+    
+
+}
+.title-section{
+    color:#F9FAF8;
+    background-color:#1F2937;
+    display: flex;
+    padding: 100px;
+    
+    
+}
+.quote-section{
+    margin:0; 
+    background-color:#E5E7EB;
+    padding: 100px;
+    text-align: left;
+
+    
+}
+
+.vertical-section{
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+}
+.placeholderbox{
+    border: 3px solid #3882F6;
+    height: 250px;
+    width: 175px;
+}
+button{
+    font-size: large;
+    background-color: #3882F6; /* When I try and switch the color to #3882F6 to match the call to action box to also have the same color for the button. Anytime I try and change it, nothing happens and goes to blank color.*/
+    color: white;
+    border-radius:8px;
+    box-shadow: none;
+    border:2px solid white;
+}
+
+.nav-section{
+    background-color: #1F2937;
+    width: 100%;
+    margin: 0 ;
+    display: flex;
+    align-content: right;
+    gap: 700px;
+    
+    
+}
+.header-logo{
+    color:#F9FAF8
+}
+.call-to-action-section{
+    background-color: #3882F6;
+    text-align:center;
+    margin: 50px;
+    padding: 20px;
+    
+
+}
+.flex-item{
+    color: grey
+}
+.thor{
+    text-align: right;
+}
+.image{
+    height:300px ;
+    margin: 100px;
+    width: 450px;
+    
+}
+nav{
+    display: flex;
+    justify-content:flex-end;
+}
+li{
+    
+    list-style-type: none;
+    float: right;
+
+}
+.rightside{
+    padding: 100px;
+    margin: 100px;
+}
+.WA{
+    font-size: 48px;
+}
