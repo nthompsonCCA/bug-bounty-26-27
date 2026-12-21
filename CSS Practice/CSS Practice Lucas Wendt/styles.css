@@ -1,0 +1,52 @@
+*{
+  font-family:sans-comic;
+  background-color:#FF00FF
+}
+
+.highlight{
+  color:#FF0000;
+}
+
+.important{
+  font-weight:bold;
+}
+
+.job-title, .company{
+  color:#0000FF
+}
+
+.employee-name{
+  color:#006FFF;
+}
+
+#skills{
+  font-style:italic;
+}
+
+#contact{
+  background-color:#FF0000;
+}
+
+h2{
+  color:#FF9999;
+}
+
+p{
+  color:#2FFF2F;
+}
+
+a:link{
+  background-color:#111111;
+}
+
+a:visited{
+  background-color:#222222;
+}
+
+a:hover{
+  background-color:#333333;
+}
+
+a:active{
+  background-color:#444444;
+}
